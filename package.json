@@ -26,6 +26,11 @@
         "label": "Tokyo Night",
         "uiTheme": "vs-dark",
         "path": "./themes/tokyo-night-color-theme.json"
+      },
+      {
+        "label": "Tokyo Night Unbordered",
+        "uiTheme": "vs-dark",
+        "path": "./themes/tokyo-night-unbordered-color-theme.json"
       }
     ]
   }
