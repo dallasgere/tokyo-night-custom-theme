@@ -6,10 +6,10 @@
   "semanticHighlighting": true,
   "semanticTokenColors": {
     "parameter.declaration": {
-      "foreground": "#c0caf5"
+      "foreground": "#e0af68"
     },
     "parameter": {
-      "foreground": "#c0caf5"
+      "foreground": "#e0af68"
     },
     "property.declaration": {
       "foreground": "#73daca"
@@ -916,7 +916,7 @@
         "meta.function.parameter variable"
       ],
       "settings": {
-        "foreground": "#c0caf5"
+        "foreground": "#e0af68"
       }
     },
     {
