@@ -9,7 +9,7 @@
       "foreground": "#e0af68"
     },
     "parameter": {
-      "foreground": "#d9d4cd"
+      "foreground": "#e0af68"
     },
     "property.declaration": {
       "foreground": "#73daca"
@@ -24,7 +24,25 @@
       "foreground": "#2ac3de"
     },
     "variable.declaration": {
-      "foreground": "#bb9af7"
+      "foreground": "#c0caf5"
+    },
+    "class": {
+      "foreground": "#0db9d7"
+    },
+    "interface": {
+      "foreground": "#0db9d7"
+    },
+    "type": {
+      "foreground": "#0db9d7"
+    },
+    "typeParameter": {
+      "foreground": "#0db9d7"
+    },
+    "enum": {
+      "foreground": "#0db9d7"
+    },
+    "struct": {
+      "foreground": "#0db9d7"
     },
     "variable": {
       "foreground": "#c0caf5"
@@ -924,7 +942,7 @@
         "variable.other.declaration"
       ],
       "settings": {
-        "foreground": "#bb9af7"
+        "foreground": "#c0caf5"
       }
     },
     {
@@ -932,7 +950,7 @@
       "scope": "entity.other.inherited-class",
       "settings": {
         "fontStyle": "",
-        "foreground": "#bb9af7"
+        "foreground": "#0db9d7"
       }
     },
     {
@@ -962,6 +980,24 @@
       "scope": "entity.name",
       "settings": {
         "foreground": "#c0caf5"
+      }
+    },
+    {
+      "name": "Types - Classes, Interfaces, Type Aliases, Enums",
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "entity.name.type.class",
+        "entity.name.type.interface",
+        "entity.name.type.alias",
+        "entity.name.type.enum",
+        "entity.name.type.parameter",
+        "entity.other.inherited-class",
+        "meta.type.annotation entity.name.type",
+        "new.expr entity.name.type"
+      ],
+      "settings": {
+        "foreground": "#0db9d7"
       }
     },
     {
