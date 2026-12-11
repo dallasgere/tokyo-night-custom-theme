@@ -5,33 +5,24 @@
   "type": "dark",
   "semanticHighlighting": true,
   "semanticTokenColors": {
-    "parameter.declaration": {
-      "foreground": "#e0af68"
-    },
-    "parameter": {
-      "foreground": "#d9d4cd"
-    },
-    "property.declaration": {
-      "foreground": "#73daca"
-    },
-    "property.defaultLibrary": {
-      "foreground": "#2ac3de"
-    },
-    "*.defaultLibrary": {
-      "foreground": "#2ac3de"
-    },
-    "variable.defaultLibrary": {
-      "foreground": "#2ac3de"
-    },
-    "variable.declaration": {
-      "foreground": "#bb9af7"
-    },
-    "variable": {
-      "foreground": "#c0caf5"
-    },
-    "property.readonly": {
-      "foreground": "#7dcfff"
-    }
+    "variable": "#c0caf5",
+    "parameter": "#c0caf5",
+    "property": "#73daca",
+    "namespace": "#a9b1d6",
+    "function": "#7aa2f7",
+    "method": "#7aa2f7",
+    "decorator": "#7aa2f7",
+    "type": "#7dcfff",
+    "class": "#7dcfff",
+    "interface": "#7dcfff",
+    "enum": "#7dcfff",
+    "struct": "#7dcfff",
+    "typeParameter": "#7dcfff",
+    "enumMember": "#ff9e64",
+    "number": "#ff9e64",
+    "string": "#9ece6a",
+    "regexp": "#9ece6a",
+    "operator": "#559de0"
   },
   "colors": {
     "foreground": "#a9b1d6",
@@ -117,12 +108,12 @@
     "scrollbarSlider.background": "#868bc415",
     "scrollbarSlider.hoverBackground": "#868bc410",
     "scrollbarSlider.activeBackground": "#868bc422",
-    "editorBracketHighlight.foreground1": "#698cd6",
-    "editorBracketHighlight.foreground2": "#68b3de",
-    "editorBracketHighlight.foreground3": "#a78bda",
-    "editorBracketHighlight.foreground4": "#25aac2",
-    "editorBracketHighlight.foreground5": "#80a856",
-    "editorBracketHighlight.foreground6": "#c49a5a",
+    "editorBracketHighlight.foreground1": "#7aa2f7",
+    "editorBracketHighlight.foreground2": "#7dcfff",
+    "editorBracketHighlight.foreground3": "#bb9af7",
+    "editorBracketHighlight.foreground4": "#7aa2f7",
+    "editorBracketHighlight.foreground5": "#7dcfff",
+    "editorBracketHighlight.foreground6": "#bb9af7",
     "editorBracketHighlight.unexpectedBracket.foreground": "#db4b4b",
     "editorBracketPairGuide.activeBackground1": "#698cd6",
     "editorBracketPairGuide.activeBackground2": "#68b3de",
@@ -134,7 +125,7 @@
     "editor.background": "#1a1b26",
     "editor.foreground": "#a9b1d6",
     "editor.foldBackground": "#1111174a",
-    "editorLink.activeForeground": "#acb0d0",
+    "editorLink.activeForeground": "#7aa2f7",
     "editor.selectionBackground": "#515c7e4d",
     "editor.inactiveSelectionBackground": "#515c7e25",
     "editor.findMatchBackground": "#3d59a166",
@@ -266,7 +257,7 @@
     "titleBar.inactiveBackground": "#16161e",
     "titleBar.border": "#1a1a25",
     "walkThrough.embeddedEditorBackground": "#16161e",
-    "textLink.foreground": "#6183bb",
+    "textLink.foreground": "#7aa2f7",
     "textLink.activeForeground": "#7dcfff",
     "textPreformat.foreground": "#9699a8",
     "textBlockQuote.background": "#16161e",
@@ -365,7 +356,7 @@
     "gitlens.gutterBackgroundColor": "#16161e",
     "notificationCenterHeader.background": "#222535",
     "notifications.background": "#222535",
-    "notificationLink.foreground": "#6183bb",
+    "notificationLink.foreground": "#7aa2f7",
     "notificationsErrorIcon.foreground": "#bb616b",
     "notificationsWarningIcon.foreground": "#bba461",
     "notificationsInfoIcon.foreground": "#0da0ba",
@@ -537,7 +528,8 @@
         "constant.language",
         "constant.numeric",
         "support.constant",
-        "constant.other.caps"
+        "constant.other.caps",
+        "variable.other.enummember"
       ],
       "settings": {
         "foreground": "#ff9e64"
@@ -550,7 +542,8 @@
         "constant.other.symbol",
         "constant.other.key",
         "meta.attribute-selector",
-        "string constant.character"
+        "string constant.character",
+        "punctuation.definition.string"
       ],
       "settings": {
         "fontStyle": "",
@@ -564,7 +557,7 @@
         "constant.other.color.rgb-value.hex punctuation.definition.constant"
       ],
       "settings": {
-        "foreground": "#9aa5ce"
+        "foreground": "#559de0"
       }
     },
     {
@@ -586,7 +579,10 @@
     },
     {
       "name": "Storage Type",
-      "scope": "storage.type",
+      "scope": [
+        "storage.type",
+        "storage.type.function"
+      ],
       "settings": {
         "foreground": "#bb9af7"
       }
@@ -598,7 +594,7 @@
         "storage.modifier"
       ],
       "settings": {
-        "foreground": "#a988e5"
+        "foreground": "#bb9af7"
       }
     },
     {
@@ -626,7 +622,7 @@
         "meta.tag.blade keyword.other.type.php"
       ],
       "settings": {
-        "foreground": "#0db9d7"
+        "foreground": "#bb9af7"
       }
     },
     {
@@ -636,8 +632,7 @@
         "keyword.operator.rest"
       ],
       "settings": {
-        "foreground": "#f7768e",
-        "fontStyle": "bold"
+        "foreground": "#559de0"
       }
     },
     {
@@ -647,31 +642,51 @@
         "keyword.control.as",
         "keyword.other",
         "keyword.operator.bitwise.shift",
-        "punctuation",
-        "expression.embbeded.vue punctuation.definition.tag",
         "text.html.twig meta.tag.inline.any.html",
         "meta.tag.template.value.twig meta.function.arguments.twig",
-        "meta.directive.vue punctuation.separator.key-value.html",
-        "punctuation.definition.constant.markdown",
-        "punctuation.definition.string",
-        "punctuation.support.type.property-name",
         "text.html.vue-html meta.tag",
         "meta.attribute.directive",
+        "keyword.other.template",
+        "keyword.other.substitution",
+        "entity.name.operator",
+        "meta.at-rule.function variable.parameter.url"
+      ],
+      "settings": {
+        "foreground": "#559de0"
+      }
+    },
+    {
+      "name": "Punctuation",
+      "scope": [
+        "punctuation",
+        "expression.embbeded.vue punctuation.definition.tag",
+        "meta.directive.vue punctuation.separator.key-value.html",
+        "punctuation.definition.constant.markdown",
+        "punctuation.support.type.property-name",
         "punctuation.definition.keyword",
         "punctuation.terminator.rule",
         "punctuation.definition.entity",
         "punctuation.separator.inheritance.php",
-        "keyword.other.template",
-        "keyword.other.substitution",
-        "entity.name.operator",
         "meta.property-list punctuation.separator.key-value",
         "meta.at-rule.mixin punctuation.separator.key-value",
-        "meta.at-rule.function variable.parameter.url",
         "meta.embedded.inline.phpx punctuation.definition.tag.begin.html",
-        "meta.embedded.inline.phpx punctuation.definition.tag.end.html"
+        "meta.embedded.inline.phpx punctuation.definition.tag.end.html",
+        "entity.other.attribute-name.pseudo-class punctuation.definition.entity",
+        "entity.other.attribute-name.pseudo-element punctuation.definition.entity",
+        "entity.other.attribute-name.class punctuation.definition.entity"
       ],
       "settings": {
-        "foreground": "#89ddff"
+        "foreground": "#9aa5ce"
+      }
+    },
+    {
+      "name": "Constructor keyword",
+      "scope": [
+        "keyword.operator.new",
+        "keyword.control.new"
+      ],
+      "settings": {
+        "foreground": "#559de0"
       }
     },
     {
@@ -685,7 +700,7 @@
         "meta.import keyword.other"
       ],
       "settings": {
-        "foreground": "#7dcfff"
+        "foreground": "#bb9af7"
       }
     },
     {
@@ -700,17 +715,30 @@
       }
     },
     {
+      "name": "Exception control flow",
+      "scope": [
+        "keyword.control.trycatch",
+        "keyword.control.exception",
+        "keyword.control.throw",
+        "keyword.control.flow.throw",
+        "keyword.control.raise",
+        "keyword.control.flow.raise"
+      ],
+      "settings": {
+        "foreground": "#f7768e"
+      }
+    },
+    {
       "name": "Keyword SQL",
       "scope": "keyword.other.DML",
       "settings": {
-        "foreground": "#7dcfff"
+        "foreground": "#bb9af7"
       }
     },
     {
       "name": "Keyword Operator Logical, Arrow, Ternary, Comparison",
       "scope": [
         "keyword.operator.logical",
-        "storage.type.function",
         "keyword.operator.bitwise",
         "keyword.operator.ternary",
         "keyword.operator.comparison",
@@ -718,7 +746,7 @@
         "keyword.operator.or.regexp"
       ],
       "settings": {
-        "foreground": "#bb9af7"
+        "foreground": "#559de0"
       }
     },
     {
@@ -737,7 +765,7 @@
         "meta.tag"
       ],
       "settings": {
-        "foreground": "#ec667d"
+        "foreground": "#f7768e"
       }
     },
     {
@@ -747,7 +775,7 @@
         "text.html.php meta.embedded.block.html meta.tag.metadata.script.end.html punctuation.definition.tag.begin.html text.html.basic"
       ],
       "settings": {
-        "foreground": "#d253ad"
+        "foreground": "#9aa5ce"
       }
     },
     {
@@ -761,7 +789,7 @@
         "constant.other"
       ],
       "settings": {
-        "foreground": "#e0af68"
+        "foreground": "#c0caf5"
       }
     },
     {
@@ -784,7 +812,7 @@
       "name": "Variable Array Key",
       "scope": "meta.array.literal variable",
       "settings": {
-        "foreground": "#7dcfff"
+        "foreground": "#a9b1d6"
       }
     },
     {
@@ -812,35 +840,35 @@
         "meta.function-call variable.other.object.property"
       ],
       "settings": {
-        "foreground": "#7dcfff"
+        "foreground": "#73daca"
       }
     },
     {
       "name": "Object Property",
       "scope": "variable.other.object.property",
       "settings": {
-        "foreground": "#c0caf5"
+        "foreground": "#73daca"
       }
     },
     {
       "name": "Object Literal Member lvl 3 (Vue Prop Validation)",
       "scope": "meta.objectliteral meta.object.member meta.objectliteral meta.object.member meta.objectliteral meta.object.member meta.object-literal.key",
       "settings": {
-        "foreground": "#41a6b5"
+        "foreground": "#73daca"
       }
     },
     {
       "name": "C-related Block Level Variables",
       "scope": "source.cpp meta.block variable.other",
       "settings": {
-        "foreground": "#f7768e"
+        "foreground": "#c0caf5"
       }
     },
     {
       "name": "Other Variable",
       "scope": "support.other.variable",
       "settings": {
-        "foreground": "#f7768e"
+        "foreground": "#c0caf5"
       }
     },
     {
@@ -860,8 +888,6 @@
       "name": "Function Definition",
       "scope": [
         "entity.name.function",
-        "variable.other.enummember",
-        "meta.function-call",
         "meta.function-call entity.name.function",
         "variable.function",
         "meta.definition.method entity.name.function",
@@ -880,7 +906,7 @@
         "meta.function.parameter variable"
       ],
       "settings": {
-        "foreground": "#e0af68"
+        "foreground": "#c0caf5"
       }
     },
     {
@@ -893,7 +919,7 @@
         "keyword.other.unit"
       ],
       "settings": {
-        "foreground": "#bb9af7"
+        "foreground": "#ff9e64"
       }
     },
     {
@@ -906,7 +932,7 @@
         "variable.other.declaration"
       ],
       "settings": {
-        "foreground": "#bb9af7"
+        "foreground": "#c0caf5"
       }
     },
     {
@@ -914,7 +940,7 @@
       "scope": "entity.other.inherited-class",
       "settings": {
         "fontStyle": "",
-        "foreground": "#bb9af7"
+        "foreground": "#7dcfff"
       }
     },
     {
@@ -933,10 +959,12 @@
         "support.constant.json",
         "entity.name.namespace",
         "meta.import.qualifier",
-        "variable.other.constant.object"
+        "variable.other.constant.object",
+        "entity.name.type",
+        "entity.name.class"
       ],
       "settings": {
-        "foreground": "#0db9d7"
+        "foreground": "#7dcfff"
       }
     },
     {
@@ -950,7 +978,7 @@
       "name": "Support Function",
       "scope": "support.function",
       "settings": {
-        "foreground": "#0db9d7"
+        "foreground": "#7aa2f7"
       }
     },
     {
@@ -967,7 +995,7 @@
         "support.type.map.key"
       ],
       "settings": {
-        "foreground": "#7aa2f7"
+        "foreground": "#73daca"
       }
     },
     {
@@ -977,7 +1005,7 @@
         "meta.definition.variable"
       ],
       "settings": {
-        "foreground": "#9ece6a"
+        "foreground": "#c0caf5"
       }
     },
     {
@@ -987,40 +1015,35 @@
         "meta.at-rule.mixin.scss entity.name.function.scss"
       ],
       "settings": {
-        "foreground": "#9ece6a"
+        "foreground": "#7aa2f7"
       }
     },
     {
       "name": "CSS ID",
       "scope": "entity.other.attribute-name.id",
       "settings": {
-        "foreground": "#fc7b7b"
+        "foreground": "#7aa2f7"
       }
     },
     {
       "name": "CSS Tag",
       "scope": "entity.name.tag.css",
       "settings": {
-        "foreground": "#0db9d7"
+        "foreground": "#f7768e"
       }
     },
     {
-      "name": "CSS Tag Reference, Pseudo & Class Punctuation",
-      "scope": [
-        "entity.other.attribute-name.pseudo-class punctuation.definition.entity",
-        "entity.other.attribute-name.pseudo-element punctuation.definition.entity",
-        "entity.other.attribute-name.class punctuation.definition.entity",
-        "entity.name.tag.reference"
-      ],
+      "name": "CSS Tag Reference",
+      "scope": "entity.name.tag.reference",
       "settings": {
-        "foreground": "#e0af68"
+        "foreground": "#559de0"
       }
     },
     {
       "name": "CSS Punctuation",
       "scope": "meta.property-list",
       "settings": {
-        "foreground": "#9abdf5"
+        "foreground": "#a9b1d6"
       }
     },
     {
@@ -1040,14 +1063,14 @@
         "entity.other.attribute-name.parent-selector-suffix punctuation.definition.entity.css"
       ],
       "settings": {
-        "foreground": "#73daca"
+        "foreground": "#9aa5ce"
       }
     },
     {
       "name": "CSS Punctuation comma fix",
       "scope": "meta.property-list meta.property-list",
       "settings": {
-        "foreground": "#9abdf5"
+        "foreground": "#a9b1d6"
       }
     },
     {
@@ -1076,7 +1099,7 @@
         "keyword.control punctuation.definition.keyword"
       ],
       "settings": {
-        "foreground": "#a988e5"
+        "foreground": "#bb9af7"
       }
     },
     {
@@ -1108,7 +1131,17 @@
       "name": "Language methods",
       "scope": "variable.language",
       "settings": {
-        "foreground": "#f7768e"
+        "foreground": "#c0caf5"
+      }
+    },
+    {
+      "name": "TypeScript this",
+      "scope": [
+        "variable.language.this.ts",
+        "variable.language.this.tsx"
+      ],
+      "settings": {
+        "foreground": "#e0af68"
       }
     },
     {
@@ -1126,7 +1159,7 @@
         "keyword.other.this"
       ],
       "settings": {
-        "foreground": "#f7768e"
+        "foreground": "#c0caf5"
       }
     },
     {
@@ -1137,14 +1170,14 @@
         "text.html.basic entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#bb9af7"
+        "foreground": "#73daca"
       }
     },
     {
       "name": "HTML Character Entity",
       "scope": "text.html constant.character.entity",
       "settings": {
-        "foreground": "#0DB9D7"
+        "foreground": "#ff9e64"
       }
     },
     {
@@ -1154,14 +1187,14 @@
         "meta.directive.vue entity.other.attribute-name.html"
       ],
       "settings": {
-        "foreground": "#bb9af7"
+        "foreground": "#73daca"
       }
     },
     {
       "name": "CSS ID's",
       "scope": "source.sass keyword.control",
       "settings": {
-        "foreground": "#7aa2f7"
+        "foreground": "#bb9af7"
       }
     },
     {
@@ -1201,14 +1234,14 @@
       "name": "Regular Expressions",
       "scope": "string.regexp",
       "settings": {
-        "foreground": "#b4f9f8"
+        "foreground": "#9ece6a"
       }
     },
     {
       "name": "Regular Expressions - Punctuation",
       "scope": "punctuation.definition.group",
       "settings": {
-        "foreground": "#f7768e"
+        "foreground": "#9aa5ce"
       }
     },
     {
@@ -1217,7 +1250,7 @@
         "constant.other.character-class.regexp"
       ],
       "settings": {
-        "foreground": "#bb9af7"
+        "foreground": "#9ece6a"
       }
     },
     {
@@ -1227,28 +1260,28 @@
         "punctuation.definition.character-class.regexp"
       ],
       "settings": {
-        "foreground": "#e0af68"
+        "foreground": "#ff9e64"
       }
     },
     {
       "name": "Regular Expressions - Quantifier",
       "scope": "keyword.operator.quantifier.regexp",
       "settings": {
-        "foreground": "#89ddff"
+        "foreground": "#559de0"
       }
     },
     {
       "name": "Regular Expressions - Backslash",
       "scope": "constant.character.escape.backslash",
       "settings": {
-        "foreground": "#c0caf5"
+        "foreground": "#ff9e64"
       }
     },
     {
       "name": "Escape Characters",
       "scope": "constant.character.escape",
       "settings": {
-        "foreground": "#89ddff"
+        "foreground": "#ff9e64"
       }
     },
     {
@@ -1265,101 +1298,29 @@
       "name": "CSS Units",
       "scope": "keyword.other.unit",
       "settings": {
-        "foreground": "#f7768e"
+        "foreground": "#ff9e64"
       }
     },
     {
-      "name": "JSON Key - Level 0",
+      "name": "JSON keys",
       "scope": [
-        "source.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": {
-        "foreground": "#7aa2f7"
-      }
-    },
-    {
-      "name": "JSON Key - Level 1",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": {
-        "foreground": "#0db9d7"
-      }
-    },
-    {
-      "name": "JSON Key - Level 2",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": {
-        "foreground": "#7dcfff"
-      }
-    },
-    {
-      "name": "JSON Key - Level 3",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": {
-        "foreground": "#bb9af7"
-      }
-    },
-    {
-      "name": "JSON Key - Level 4",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": {
-        "foreground": "#e0af68"
-      }
-    },
-    {
-      "name": "JSON Key - Level 5",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": {
-        "foreground": "#0db9d7"
-      }
-    },
-    {
-      "name": "JSON Key - Level 6",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
+        "support.type.property-name.json",
+        "support.type.property-name.jsonc"
       ],
       "settings": {
         "foreground": "#73daca"
       }
     },
     {
-      "name": "JSON Key - Level 7",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": {
-        "foreground": "#f7768e"
-      }
-    },
-    {
-      "name": "JSON Key - Level 8",
-      "scope": [
-        "source.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json meta.structure.dictionary.value.json meta.structure.dictionary.json support.type.property-name.json"
-      ],
-      "settings": {
-        "foreground": "#9ece6a"
-      }
-    },
-    {
       "name": "Plain Punctuation",
       "scope": "punctuation.definition.list_item.markdown",
       "settings": {
-        "foreground": "#9abdf5"
+        "foreground": "#9aa5ce"
       }
     },
     {
       "name": "Block Punctuation",
       "scope": [
-        "meta.block",
         "meta.brace",
         "punctuation.definition.block",
         "punctuation.definition.use",
@@ -1378,7 +1339,7 @@
         "punctuation.section"
       ],
       "settings": {
-        "foreground": "#9abdf5"
+        "foreground": "#9aa5ce"
       }
     },
     {
@@ -1399,14 +1360,14 @@
         "text.log"
       ],
       "settings": {
-        "foreground": "#9aa5ce"
+        "foreground": "#c0caf5"
       }
     },
     {
       "name": "Markdown - Markup Raw Inline",
       "scope": "text.html.markdown markup.inline.raw.markdown",
       "settings": {
-        "foreground": "#bb9af7"
+        "foreground": "#9ece6a"
       }
     },
     {
@@ -1424,7 +1385,7 @@
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#89ddff"
+        "foreground": "#7aa2f7"
       }
     },
     {
@@ -1435,7 +1396,7 @@
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#61bdf2"
+        "foreground": "#7aa2f7"
       }
     },
     {
@@ -1468,7 +1429,7 @@
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#9aa5ce"
+        "foreground": "#559de0"
       }
     },
     {
@@ -1479,7 +1440,7 @@
       ],
       "settings": {
         "fontStyle": "bold",
-        "foreground": "#818aaf"
+        "foreground": "#559de0"
       }
     },
     {
@@ -1541,7 +1502,7 @@
         "string.other.link.description.title.markdown"
       ],
       "settings": {
-        "foreground": "#73daca"
+        "foreground": "#7aa2f7"
       }
     },
     {
@@ -1552,7 +1513,7 @@
         "variable.language.fenced.markdown"
       ],
       "settings": {
-        "foreground": "#89ddff"
+        "foreground": "#9ece6a"
       }
     },
     {
@@ -1567,7 +1528,7 @@
       "name": "Markup - Table",
       "scope": "markup.table",
       "settings": {
-        "foreground": "#c0cefc"
+        "foreground": "#c0caf5"
       }
     },
     {
@@ -1611,14 +1572,14 @@
         "meta.preprocessor"
       ],
       "settings": {
-        "foreground": "#73daca"
+        "foreground": "#bb9af7"
       }
     },
     {
       "name": "ENV value",
       "scope": "source.env",
       "settings": {
-        "foreground": "#7aa2f7"
+        "foreground": "#c0caf5"
       }
     }
   ]
