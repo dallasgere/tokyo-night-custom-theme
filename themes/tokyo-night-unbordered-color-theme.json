@@ -88,7 +88,7 @@
     "activityBarBadge.foreground": "#fff",
     "activityBarTop.foreground": "#898daa",
     "activityBarTop.inactiveForeground": "#3b3e52",
-    "tree.indentGuidesStroke": "#373747",
+    "tree.indentGuidesStroke": "#2b2b3b",
     "sideBar.foreground": "#a7aed0",
     "sideBar.background": "#1a1b26",
     "sideBar.border": "#00000000",
