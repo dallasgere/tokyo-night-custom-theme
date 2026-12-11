@@ -2,7 +2,7 @@
   "name": "tokyo-night-custom-theme",
   "displayName": "Tokyo Night Custom Theme",
   "description": "Custom Tokyo Night theme for VS Code with harmonized crisp git diff colors, clean file selection, and a #ffffff cursor.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": "dallasgere",
   "license": "MIT",
   "engines": {
