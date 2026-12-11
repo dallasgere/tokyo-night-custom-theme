@@ -3,6 +3,7 @@
   "name": "Tokyo Night",
   "author": "Dallas Gere",
   "type": "dark",
+  "semanticHighlighting": true,
   "semanticTokenColors": {
     "parameter.declaration": {
       "foreground": "#e0af68"
@@ -27,6 +28,9 @@
     },
     "variable": {
       "foreground": "#c0caf5"
+    },
+    "property.readonly": {
+      "foreground": "#7dcfff"
     }
   },
   "colors": {
