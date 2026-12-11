@@ -1184,14 +1184,14 @@
       "name": "Deleted",
       "scope": "markup.deleted",
       "settings": {
-        "foreground": "#914c54"
+        "foreground": "#c0777e"
       }
     },
     {
       "name": "Changed",
       "scope": "markup.changed",
       "settings": {
-        "foreground": "#6183bb"
+        "foreground": "#698cc4"
       }
     },
     {
@@ -1616,36 +1616,6 @@
       "scope": "source.env",
       "settings": {
         "foreground": "#7aa2f7"
-      }
-    },
-    {
-      "name": "Harmonized Diff Inserted",
-      "scope": [
-        "markup.inserted",
-        "markup.inserted.diff"
-      ],
-      "settings": {
-        "foreground": "#9ece6a"
-      }
-    },
-    {
-      "name": "Harmonized Diff Deleted",
-      "scope": [
-        "markup.deleted",
-        "markup.deleted.diff"
-      ],
-      "settings": {
-        "foreground": "#f7768e"
-      }
-    },
-    {
-      "name": "Harmonized Diff Changed",
-      "scope": [
-        "markup.changed",
-        "markup.changed.diff"
-      ],
-      "settings": {
-        "foreground": "#e0af68"
       }
     }
   ]
